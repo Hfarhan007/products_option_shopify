@@ -24,7 +24,9 @@ export default function App() {
         <Link to="/app" rel="home">
           Home
         </Link>
-        <Link to="/app/additional">Additional page</Link>
+        <Link to="/app/option">Options set</Link>
+        <Link to="/app/Integrations">3rd-Party Integrations</Link>
+        <Link to="/app/more-apps">Our Apps</Link>
       </NavMenu>
       <Outlet />
     </AppProvider>

@@ -71,3 +71,9 @@
     padding-bottom: 1rem;
   }
 }
+.Polaris-Modal-Dialog__Modal {
+    position: relative;
+    max-width: 60.75rem;
+    margin: 0 auto;
+    border-radius: var(--p-border-radius-400);
+}
